@@ -27,70 +27,9 @@ offsec-knowledge/
 │
 ├── README.md
 │
-├── fundamentals/
-│   ├── networking/
-│   ├── linux/
-│   ├── windows/
-│   ├── authentication/
-│   └── web/
-│
-├── reconnaissance/
-│   ├── passive/
-│   ├── active/
-│   ├── enumeration/
-│   └── osint/
-│
-├── exploitation/
-│   ├── web/
-│   ├── network/
-│   ├── authentication/
-│   └── client-side/
-│
-├── privilege-escalation/
-│   ├── linux/
-│   └── windows/
-│
-├── post-exploitation/
-│   ├── linux/
-│   ├── windows/
-│   └── active-directory/
-│
-├── active-directory/
-│   ├── fundamentals/
-│   ├── enumeration/
-│   ├── attacks/
-│   └── defense-evasion/
-│
-├── web-security/
-│   ├── http/
-│   ├── authentication/
-│   ├── injection/
-│   ├── access-control/
-│   ├── file-handling/
-│   └── api/
-│
-├── tools/
-│   ├── nmap/
-│   ├── burp-suite/
-│   ├── ffuf/
-│   ├── impacket/
-│   └── metasploit/
-│
-├── labs/
-│   ├── writeups/
-│   └── lessons-learned/
-│
-├── methodology/
-│   ├── reconnaissance.md
-│   ├── enumeration.md
-│   ├── exploitation.md
-│   └── reporting.md
-│
-└── references/
-    ├── books.md
-    ├── courses.md
-    ├── documentation.md
-    └── useful-resources.md
+├── web security/
+│   ├── web cache deception/
+│ 
 ```
 
 ---
@@ -299,14 +238,7 @@ The information is provided for educational purposes and does not constitute aut
 
 ## 🚀 Long-Term Goal
 
-Build a practical, searchable OffSec knowledge base that documents not only **what to do**, but also:
-
-> **What am I looking at?**
-> **Why might this be vulnerable?**
-> **What evidence supports my hypothesis?**
-> **How can I safely validate it?**
-> **What did I learn from the result?**
-> **How could this be prevented?**
+Build a practical, searchable OffSec knowledge base that documents not only **what to do**
 
 ---
 
