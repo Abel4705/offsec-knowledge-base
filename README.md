@@ -27,9 +27,26 @@ offsec-knowledge/
 │
 ├── README.md
 │
-├── web security/
-│   ├── web cache deception/
-│ 
+Projects/
+└── Target
+    ├── EPT
+    │   ├── evidence
+    │   │   ├── credentials
+    │   │   ├── data
+    │   │   └── screenshots
+    │   ├── logs
+    │   ├── scans
+    │   ├── scope
+    │   └── tools
+    └── IPT
+        ├── evidence
+        │   ├── credentials
+        │   ├── data
+        │   └── screenshots
+        ├── logs
+        ├── scans
+        ├── scope
+        └── tools
 ```
 
 ---
