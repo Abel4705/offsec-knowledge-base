@@ -1,0 +1,9 @@
+sudo openvpn user.ovpn
+The last line Initialization Sequence Completed tells us that we successfully connected to the VPN.
+
+
+ifconfig
+Shows IP, if using a vpn it'll show up as tun
+
+netstat -rn
+will show us the networks accessible via the VPN.
