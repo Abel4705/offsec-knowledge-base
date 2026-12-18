@@ -27,26 +27,139 @@ offsec-knowledge/
 │
 ├── README.md
 │
-Projects/
-└── Target
-    ├── EPT
-    │   ├── evidence
-    │   │   ├── credentials
-    │   │   ├── data
-    │   │   └── screenshots
-    │   ├── logs
-    │   ├── scans
-    │   ├── scope
-    │   └── tools
-    └── IPT
-        ├── evidence
-        │   ├── credentials
-        │   ├── data
-        │   └── screenshots
-        ├── logs
-        ├── scans
-        ├── scope
-        └── tools
+├── 00-FOUNDATIONS/
+│   ├── Networking/
+│   │   ├── TCP-IP.md
+│   │   ├── DNS.md
+│   │   ├── HTTP-HTTPS.md
+│   │   ├── Ports-Protocols.md
+│   │   └── Subnetting.md
+│   │
+│   ├── Linux/
+│   ├── Windows/
+│   ├── Active-Directory/
+│   └── Security-Fundamentals/
+│
+├── 01-METHODOLOGY/
+│   ├── Reconnaissance/
+│   │   ├── Passive-Recon.md
+│   │   └── Active-Recon.md
+│   ├── Enumeration/
+│   ├── Vulnerability-Assessment/
+│   ├── Exploitation/
+│   ├── Post-Exploitation/
+│   ├── Privilege-Escalation/
+│   ├── Lateral-Movement/
+│   └── Reporting/
+│
+├── 02-ATTACKS-AND-EXPLOITS/
+│   ├── Web-Application/
+│   │   ├── SQL-Injection/
+│   │   ├── Cross-Site-Scripting/
+│   │   ├── CSRF/
+│   │   ├── SSRF/
+│   │   ├── IDOR/
+│   │   ├── Authentication-Bypass/
+│   │   ├── File-Upload/
+│   │   ├── Path-Traversal/
+│   │   └── XXE/
+│   │
+│   ├── Network/
+│   │   ├── MITM/
+│   │   ├── ARP-Spoofing/
+│   │   ├── DNS-Spoofing/
+│   │   ├── VLAN-Hopping/
+│   │   └── Network-Sniffing/
+│   │
+│   ├── Active-Directory/
+│   │   ├── Kerberoasting/
+│   │   ├── AS-REP-Roasting/
+│   │   ├── Pass-The-Hash/
+│   │   ├── NTLM-Relay/
+│   │   ├── ACL-Abuse/
+│   │   └── Delegation-Misconfiguration/
+│   │
+│   ├── Password-Attacks/
+│   │   ├── Brute-Force/
+│   │   ├── Password-Spraying/
+│   │   ├── Credential-Stuffing/
+│   │   └── Hash-Cracking/
+│   │
+│   ├── Wireless/
+│   ├── Cloud/
+│   ├── Mobile/
+│   └── Social-Engineering/
+│
+├── 03-TOOLS-AND-COMMANDS/
+│   ├── Nmap/
+│   ├── Burp-Suite/
+│   ├── Metasploit/
+│   ├── Wireshark/
+│   ├── BloodHound/
+│   ├── Impacket/
+│   ├── NetExec/
+│   ├── Gobuster/
+│   ├── FFUF/
+│   ├── SQLMap/
+│   ├── Hydra/
+│   └── Hashcat/
+│
+├── 04-ENUMERATION-CHEATSHEETS/
+│   ├── Network-Enumeration.md
+│   ├── Web-Enumeration.md
+│   ├── SMB-Enumeration.md
+│   ├── LDAP-Enumeration.md
+│   ├── DNS-Enumeration.md
+│   ├── Linux-Enumeration.md
+│   ├── Windows-Enumeration.md
+│   └── Active-Directory-Enumeration.md
+│
+├── 05-PRIVILEGE-ESCALATION/
+│   ├── Linux/
+│   │   ├── SUID-SGUID.md
+│   │   ├── Sudo-Misconfigurations.md
+│   │   ├── Cron-Jobs.md
+│   │   └── Kernel-Exploits.md
+│   │
+│   └── Windows/
+│       ├── Service-Misconfigurations.md
+│       ├── Unquoted-Service-Paths.md
+│       ├── Token-Privileges.md
+│       └── Scheduled-Tasks.md
+│
+├── 06-LABS-AND-WALKTHROUGHS/
+│   ├── TryHackMe/
+│   ├── HackTheBox/
+│   ├── PortSwigger/
+│   ├── VulnHub/
+│   └── Custom-Labs/
+│
+├── 07-REAL-WORLD-CASE-STUDIES/
+│   ├── CVE-Analysis/
+│   ├── Breach-Analysis/
+│   ├── Exploit-Analysis/
+│   └── Attack-Chain-Examples/
+│
+├── 08-REPORTING-AND-REFERENCES/
+│   ├── Finding-Templates/
+│   ├── Report-Templates/
+│   ├── CVSS/
+│   ├── OWASP/
+│   ├── MITRE-ATTACK/
+│   └── Remediation-Guides/
+│
+├── 09-SCRIPTS-AND-AUTOMATION/
+│   ├── Python/
+│   ├── Bash/
+│   ├── PowerShell/
+│   └── Custom-Tools/
+│
+└── 10-RESOURCES/
+    ├── Websites.md
+    ├── Books.md
+    ├── Courses.md
+    ├── Certifications.md
+    └── Cheat-Sheets.md
 ```
 
 ---
@@ -71,6 +184,28 @@ My general approach to an assessment:
 7. Post-Exploitation
        ↓
 8. Documentation & Reporting
+
+
+Projects/
+└── Target
+    ├── EPT
+    │   ├── evidence
+    │   │   ├── credentials
+    │   │   ├── data
+    │   │   └── screenshots
+    │   ├── logs
+    │   ├── scans
+    │   ├── scope
+    │   └── tools
+    └── IPT
+        ├── evidence
+        │   ├── credentials
+        │   ├── data
+        │   └── screenshots
+        ├── logs
+        ├── scans
+        ├── scope
+        └── tools
 ```
 
 The exact workflow will vary depending on the target and assessment.
